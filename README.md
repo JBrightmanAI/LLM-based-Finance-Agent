@@ -21,7 +21,7 @@ LLM based Finance Agent is a powerful tool that leverages large language models 
 
 1. Clone the repository:
     ```sh
-    git clone https://github.com/Shengwei-Peng/LLM-based-Finance-Agent.git
+    git clone https://github.com/JBrightmanAI/LLM-based-Finance-Agent.git
     ```
 2. Navigate to the project directory:
     ```sh
